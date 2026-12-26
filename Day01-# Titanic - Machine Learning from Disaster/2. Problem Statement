@@ -1,8 +1,0 @@
-Problem statement
-The Titanic dataset contains passenger information such as passenger class, age, sex, fare and family relationships.
-
-Our objective is to develop a binary classification model that predicts whether a passenger survived the Titanic disaster.
-
-Target variable:
-- Survived = 0: Passenger did not survive.
-- Survived = 1: Passenger survived.
